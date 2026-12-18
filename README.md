@@ -104,4 +104,4 @@ frontend/src/
 
 ---
 
-<p align="center"><sub>Made by <a href="https://github.com/Eclipse27">Rajat Pandey</a> · <a href="https://portfolio-xi-liart-19.vercel.app">portfolio</a></sub></p>
+<p align="center"><sub>Made by <a href="https://github.com/Eclipse27">Rajat Pandey</a> · <a href="https://rajatpandey27.vercel.app">portfolio</a></sub></p>
